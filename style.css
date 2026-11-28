@@ -1,0 +1,49 @@
+:root{--bg:#0b141a;--bar:#202c33;--me:#005c4b;--them:#202c33;--tx:#e9edef;--dim:#8696a0;--ac:#00a884}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--tx);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;padding:.45rem .6rem;border-radius:8px}
+button:hover{background:#ffffff14}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+#app{height:100dvh;max-width:480px;margin:auto;display:flex;flex-direction:column;border-inline:1px solid #ffffff10}
+header{display:flex;align-items:center;gap:.15rem;padding:env(safe-area-inset-top) .4rem 0;background:var(--bar);min-height:3.4rem}
+header #title{flex:1;min-width:0;background:none;border:0;font-weight:600;padding:.4rem}
+header button{font-size:.85rem;color:var(--dim)}
+#chat,.shot{display:flex;flex-direction:column;gap:2px}
+#chat{flex:1;overflow:auto;padding:.8rem .7rem}
+.b{max-width:82%;padding:.35rem .55rem .3rem;border-radius:10px;white-space:pre-wrap;word-break:break-word;cursor:pointer}
+.b.them{align-self:flex-start;background:var(--them)}
+.b.me{align-self:flex-end;background:var(--me)}
+.b.first{margin-top:.5rem}
+.b.them.first{border-top-left-radius:2px}
+.b.me.first{border-top-right-radius:2px}
+.b i{float:right;font-size:.68rem;font-style:normal;color:#ffffff99;margin:.55rem 0 0 .6rem}
+.nm{display:block;font-size:.8rem;font-weight:600}
+.sys{align-self:center;background:#182229;color:var(--dim);font-size:.78rem;padding:.25rem .7rem;border-radius:8px;margin:.5rem 0;cursor:pointer;text-align:center}
+footer{background:var(--bar);padding:.5rem .6rem calc(.5rem + env(safe-area-inset-bottom))}
+#chips{display:flex;gap:.4rem;overflow-x:auto;padding-bottom:.45rem}
+.chip{border:1.5px solid var(--c);border-radius:99px;padding:.15rem .8rem;white-space:nowrap;font-size:.85rem}
+.chip.on{background:var(--c);color:#0b141a;font-weight:600}
+.row{display:flex;gap:.4rem;align-items:flex-end}
+.row select,.row textarea{background:#2a3942;border:0;border-radius:10px;padding:.5rem .6rem}
+.row textarea{flex:1;resize:none;max-height:8rem;min-width:0}
+#send{background:var(--ac);color:#fff;font-weight:600;padding:.5rem .9rem}
+.playing footer{display:none}
+.playing #chat{cursor:pointer}
+dialog{background:#111b21;color:var(--tx);border:1px solid #ffffff20;border-radius:14px;width:min(92vw,420px);padding:1rem}
+dialog::backdrop{background:#000a}
+dialog h3{margin:.1rem 0 .8rem}
+dialog textarea,dialog input:not([type=color],[type=radio],[type=file]),dialog select{width:100%;background:#2a3942;border:0;border-radius:8px;padding:.5rem;margin-bottom:.6rem}
+dialog textarea{min-height:6rem}
+.acts{display:flex;gap:.4rem;justify-content:flex-end;flex-wrap:wrap;margin-top:.4rem}
+.acts button,.full{background:#2a3942}
+.acts .pri{background:var(--ac)}
+.full{display:block;width:100%;margin-bottom:.5rem;text-align:left}
+.crow{display:flex;gap:.4rem;align-items:center;margin-bottom:.4rem}
+.crow input[type=color]{width:2.2rem;height:2.2rem;padding:0;border:0;background:none}
+.crow .nin{flex:1;margin:0!important}
+.crow label{font-size:.8rem;color:var(--dim);white-space:nowrap}
+.srow{display:flex;gap:.3rem}.srow .full{flex:1}.srow .del{margin-bottom:.5rem}
+.shot{position:fixed;left:-9999px;top:0;width:420px;background:var(--bg);padding:14px}
+.shot .head{background:var(--bar);margin:-14px -14px 10px;padding:14px;font-weight:600}
+@media (prefers-reduced-motion:no-preference){.b,.sys{animation:in .15s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
