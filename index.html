@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b141a">
+<title>Halu — tulis cerita lewat chat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <button id="bStories" aria-label="Daftar cerita">☰</button>
+    <input id="title" aria-label="Judul cerita" placeholder="Judul cerita">
+    <button id="bPlay">Putar</button>
+    <button id="bChars">Tokoh</button>
+    <button id="bExport">Ekspor</button>
+    <button id="bSave">Simpan salinan</button>
+  </header>
+  <section id="phone" class="phone">
+    <div id="sb" class="sb"></div>
+    <div id="ch" class="ch" role="button" tabindex="0" title="Pengaturan chat"></div>
+    <main id="chat"></main>
+    <div id="ib" class="ib"></div>
+  </section>
+  <footer>
+    <div id="chips"></div>
+    <select id="rep" aria-label="Balas pesan" hidden></select>
+    <div class="row">
+      <select id="kind" aria-label="Jenis"><option value="msg">Pesan</option><option value="sys">Keterangan</option><option value="img">Gambar</option><option value="stk">Stiker</option><option value="vn">Suara</option></select>
+      <textarea id="text" rows="1" placeholder="Ketik pesan…"></textarea>
+      <button id="send">Kirim</button>
+    </div>
+  </footer>
+  <input type="file" id="pic" accept="image/*" hidden>
+</div>
+<dialog id="dlg"></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
